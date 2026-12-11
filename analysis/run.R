@@ -4,7 +4,10 @@
 devtools::load_all()
 
 # 1. Download the raw data into data-raw/
-
+raw_path <- download_data(
+  url = "https://insileco-workshop.s3.ca-central-1.amazonaws.com/ai-r-workshop/round_goby_occurrences.csv",
+  path = "data-raw/round_goby_occurrences.csv"
+)
 
 # 2. Clean the occurrences
 
